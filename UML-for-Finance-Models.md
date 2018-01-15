@@ -26,13 +26,16 @@ Calculate vanilla loans
 ```
 
 ```
-Mortgage :: Loan
+Mortgage( Loan )
 ------------------------------
-+ insurance : Insurance()
-
++ monthly_insurance   : Float
++ monthly_maintenance : Float
 
 ------------------------------
-
++ estimate_insurance()
++ estimate_maintenance()
++ 
++ calc_amortization_schedule()
 ------------------------------
 Calculate home loans
 ```
