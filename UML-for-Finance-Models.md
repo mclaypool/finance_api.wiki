@@ -5,6 +5,9 @@ Loan
 + apr 	 : Float
 + years  : Float
 + amount : Float
++ sched_prepayments : [String, Float]
++ onetime_prepayments : [Date, Float]
+
 ------------------------------
 + calc_monthly_payment()
 + calc_payment_ppart()
