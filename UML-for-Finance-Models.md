@@ -30,12 +30,12 @@ Mortgage( Loan )
 ------------------------------
 + monthly_insurance   : Float
 + monthly_maintenance : Float
-
++ pmi : Float
 ------------------------------
 + estimate_insurance()
 + estimate_maintenance()
-+ 
-+ calc_amortization_schedule()
++ estimate_pmi()
++ amortize_costs()
 ------------------------------
 Calculate home loans
 ```
